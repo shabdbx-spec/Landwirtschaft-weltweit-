@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#183c35">
+  <meta name="description" content="Interaktive Lern-App zu weltweiten landwirtschaftlichen Produktionsweisen für die Geographie Q1.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>Landwirtschaft weltweit · Geographie Q1</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Startseite">
+      <span class="brand-mark">LW</span>
+      <span><strong>Landwirtschaft weltweit</strong><small>Geographie · Q1</small></span>
+    </a>
+    <button class="icon-button" id="glossaryTop" aria-label="Glossar öffnen" title="Glossar">Aa</button>
+  </header>
+
+  <main id="app">
+    <section class="hero">
+      <div class="eyebrow">LERNMODUL · 30 MINUTEN</div>
+      <h1>Landwirtschaft weltweit</h1>
+      <p class="hero-lead">Sieben Raumbeispiele. Unterschiedliche Produktionsweisen. Wirtschaftliche, soziale und ökologische Folgen.</p>
+      <div class="hero-meta"><span>Q1.1</span><span>7 Raumbeispiele</span><span>Interaktiv lernen</span></div>
+      <button class="primary-button" id="startLearning">Lernen starten <span>→</span></button>
+    </section>
+
+    <section class="progress-panel" aria-label="Lernfortschritt">
+      <div class="progress-heading"><strong>Dein Lernfortschritt</strong><span id="progressText">0 von 7 Themen</span></div>
+      <div class="progress-track"><div id="progressBar"></div></div>
+      <div class="progress-note">Bearbeitete Raumbeispiele werden hier markiert.</div>
+    </section>
+
+    <section class="section-block" id="route">
+      <div class="section-kicker">DEIN LERNWEG</div>
+      <h2>In 30 Minuten zum Überblick</h2>
+      <div class="timeline">
+        <div><b>05 min</b><span><strong>Grundlagen</strong><small>Begriffe und Zusammenhänge verstehen</small></span></div>
+        <div><b>17 min</b><span><strong>Raumbeispiele</strong><small>Sieben Länder und ihre Schwerpunkte</small></span></div>
+        <div><b>04 min</b><span><strong>Vergleichen</strong><small>Gemeinsamkeiten und Unterschiede erkennen</small></span></div>
+        <div><b>04 min</b><span><strong>Wissen prüfen</strong><small>Kurzer Selbsttest mit Rückmeldung</small></span></div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-kicker">DIE SIEBEN RAUMBEISPIELE</div>
+      <div class="section-title-row"><h2>Wähle ein Thema</h2><span class="muted">Tippen zum Öffnen</span></div>
+      <div id="caseGrid" class="case-grid"></div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-kicker">ZENTRALE LEITFRAGE</div>
+      <div class="question-card">
+        <span class="quote-mark">“</span>
+        <h2>Wie unterscheiden sich landwirtschaftliche Produktionsweisen weltweit – und welche wirtschaftlichen, sozialen und ökologischen Folgen haben sie?</h2>
+        <p>Untersuche jedes Raumbeispiel aus mehreren Perspektiven. Eine gute Bewertung berücksichtigt nicht nur den Ertrag, sondern auch Menschen, Umwelt und Zukunftsfähigkeit.</p>
+      </div>
+    </section>
+
+    <section class="section-block" id="glossarySection">
+      <div class="section-kicker">NACHschlagen & VERSTEHEN</div>
+      <div class="section-title-row"><h2>Fachbegriffe</h2><span class="muted" id="termCount">0 Begriffe</span></div>
+      <p class="section-intro">Alle Begriffe sind hier gesammelt. Markierte Begriffe in den Themenkarten kannst du direkt antippen.</p>
+      <label class="search-wrap"><span>⌕</span><input id="termSearch" type="search" placeholder="Begriff suchen …" autocomplete="off"></label>
+      <div id="glossaryList" class="glossary-list"></div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-kicker">VERGLEICHEN</div>
+      <h2>Was steht im Mittelpunkt?</h2>
+      <div class="compare-list" id="compareList"></div>
+    </section>
+
+    <section class="section-block" id="quizSection">
+      <div class="section-kicker">WISSENSCHECK · 4 MINUTEN</div>
+      <h2>Was hast du behalten?</h2>
+      <p class="section-intro">Beantworte fünf Fragen. Du bekommst direkt eine Rückmeldung.</p>
+      <div id="quiz" class="quiz-card"></div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-kicker">DEIN ABSCHLUSS</div>
+      <h2>Das solltest du können</h2>
+      <div class="checklist">
+        <label><input type="checkbox"> Ich kann die sieben Raumbeispiele auf der Weltkarte verorten.</label>
+        <label><input type="checkbox"> Ich kann natürliche Voraussetzungen und Produktionsweisen beschreiben.</label>
+        <label><input type="checkbox"> Ich kann wirtschaftliche und soziale Folgen erklären.</label>
+        <label><input type="checkbox"> Ich kann ökologische Folgen und Nutzungskonflikte untersuchen.</label>
+        <label><input type="checkbox"> Ich kann die Nachhaltigkeit beurteilen und Vorschläge begründen.</label>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>Geographie Q1 · Landwirtschaft weltweit</span><button id="resetProgress" class="text-button">Fortschritt zurücksetzen</button></footer>
+
+  <dialog id="caseDialog" class="modal">
+    <div class="modal-header"><span class="modal-kicker" id="caseNumber"></span><button class="close-button" data-close="caseDialog" aria-label="Schließen">×</button></div>
+    <div class="modal-body" id="caseContent"></div>
+    <div class="modal-footer"><button class="primary-button" id="markDone">Thema als bearbeitet markieren ✓</button></div>
+  </dialog>
+
+  <dialog id="termDialog" class="term-modal">
+    <button class="close-button close-floating" data-close="termDialog" aria-label="Schließen">×</button>
+    <div class="term-label">FACHBEGRIFF</div><h2 id="termTitle"></h2><p id="termDefinition"></p><div id="termExample" class="term-example"></div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
