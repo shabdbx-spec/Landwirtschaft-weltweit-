@@ -1,38 +1,24 @@
 # Landwirtschaft weltweit – Geographie Q1
 
-Eine mobiloptimierte, statische Lern-App für iPad, iPhone und Desktop. Die Inhalte orientieren sich am Arbeitsblatt **„Q1.1: AB2 – Thema: Landwirtschaft“**.
+Interaktive, responsive 20-Minuten-Lerneinheit für GitHub Pages.
 
-## Funktionen
-- 30-Minuten-Lernpfad
-- Sieben interaktive Raumbeispiele
-- Fachbegriffe direkt im Text antippbar
-- Vollständiges, durchsuchbares Glossar
-- Vergleichsübersicht der sieben Schwerpunkte
-- Fünf Fragen mit unmittelbarer Rückmeldung
-- Lernfortschritt wird lokal im Browser gespeichert
-- PWA-Unterstützung mit Offline-Cache
+## Inhalt
+- Lernschwerpunkt: ausführlicher Informationstext zu Burkina Faso (kleinbäuerlicher Baumwollanbau und Subsistenzwirtschaft)
+- Sechs kurze Wiederholungsimpulse zu den weiteren Präsentationen
+- 25 anklickbare Fachbegriffe mit Erklärungen und durchsuchbares Lexikon
+- 11 automatisch ausgewertete Wissensfragen mit unmittelbarem Feedback
+- Sichtbarer Lernfortschritt (abgeschlossene Schritte) und Trefferquote in Prozent
+- Funktioniert ohne Backend; der Lernstand gilt während der geöffneten Sitzung
 
-## Lokal starten
-Einfach `index.html` im Browser öffnen. Für Service Worker und Installierbarkeit als PWA sollte die App über HTTPS oder einen lokalen Webserver laufen.
+## Veröffentlichung auf GitHub Pages
+1. Alle Dateien und den Ordner `assets` in das Hauptverzeichnis des Repositorys hochladen.
+2. In **Settings → Pages** `Deploy from a branch`, Branch `main` und Ordner `/ (root)` auswählen.
+3. Nach dem Deployment die angezeigte Pages-Adresse öffnen.
 
-## Auf GitHub Pages veröffentlichen
-1. Neues GitHub-Repository anlegen.
-2. Alle Dateien und Ordner aus diesem Projekt hochladen.
-3. In **Settings → Pages** als Quelle `Deploy from a branch` wählen.
-4. Branch `main`, Ordner `/ (root)` auswählen und speichern.
-5. Die angezeigte GitHub-Pages-Adresse auf dem iPad/iPhone öffnen.
+## Fachliche Grundlage
+Die Burkina-Faso-Darstellung orientiert sich an Informationen der FAO und ergänzenden Länderinformationen. Die sechs weiteren Raumbeispiele greifen die fachlichen Schwerpunkte des Arbeitsblatts auf und dienen der Wiederholung der gehörten Präsentationen.
 
-## Auf iPad/iPhone installieren
-1. Die veröffentlichte HTTPS-Seite in Safari öffnen.
-2. Auf **Teilen** tippen.
-3. **Zum Home-Bildschirm** wählen.
-4. Den Namen bestätigen und hinzufügen.
-
-## Inhalte und fachliche Genauigkeit
-Das Arbeitsblatt liefert die sieben Raumbeispiele, ihre fachlichen Schwerpunkte und die fünf Untersuchungsdimensionen. Die App übernimmt diese Struktur. Die Glossardefinitionen sind ergänzende Lernhilfen; sie ersetzen keine Recherche zu den konkreten Fallbeispielen. Die App behauptet daher nicht, dass die Leitfragen bereits durch konkrete Länderfakten beantwortet sind.
-
-## Anpassungen
-- Raumbeispiele und Leitfragen: `app.js`, Array `cases`
-- Fachbegriffe: `app.js`, Objekt `terms`
-- Quiz: `app.js`, Array `quizQuestions`
-- Farben und Layout: `styles.css`
+- FAO: [Soil and water conservation techniques in Burkina Faso](https://www.fao.org/family-farming/detail/en/c/1636566/)
+- FAO: [Bottlenecks, risks and stresses in the cotton supply chain in Burkina Faso](https://www.fao.org/family-farming/detail/ar/c/1653655/)
+- FAO: [Burkina Faso – IPPM programme](https://www.fao.org/agriculture/ippm/projects/burkina-faso/en/)
+- FAO: [GIEWS Country Brief – Burkina Faso](https://www.fao.org/giews/countrybrief/country.jsp?code=BFA)

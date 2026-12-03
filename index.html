@@ -1,112 +1,40 @@
 <!doctype html>
 <html lang="de">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#183c35">
-  <meta name="description" content="Interaktive Lern-App zu weltweiten landwirtschaftlichen Produktionsweisen für die Geographie Q1.">
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <title>Landwirtschaft weltweit · Geographie Q1</title>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#244b3b"><meta name="description" content="20-minütige interaktive Lerneinheit zur Landwirtschaft weltweit für Q1">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+  <title>Landwirtschaft weltweit | Q1</title>
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#" aria-label="Startseite">
-      <span class="brand-mark">LW</span>
-      <span><strong>Landwirtschaft weltweit</strong><small>Geographie · Q1</small></span>
-    </a>
-    <button class="icon-button" id="glossaryTop" aria-label="Glossar öffnen" title="Glossar">Aa</button>
-  </header>
-
-  <main id="app">
-    <section class="hero">
-      <div class="eyebrow">LERNMODUL · 30 MINUTEN</div>
-      <h1>Landwirtschaft weltweit</h1>
-      <p class="hero-lead">Sieben Raumbeispiele. Unterschiedliche Produktionsweisen. Wirtschaftliche, soziale und ökologische Folgen.</p>
-      <div class="hero-meta"><span>Q1.1</span><span>7 Raumbeispiele</span><span>Interaktiv lernen</span></div>
-      <button class="primary-button" id="startLearning">Lernen starten <span>→</span></button>
-    </section>
-
-    <section class="progress-panel" aria-label="Lernfortschritt">
-      <div class="progress-heading"><strong>Dein Lernfortschritt</strong><span id="progressText">0 von 7 Themen</span></div>
-      <div class="progress-track"><div id="progressBar"></div></div>
-      <div class="progress-note">Bearbeitete Raumbeispiele werden hier markiert.</div>
-    </section>
-
-    <section class="section-block" id="route">
-      <div class="section-kicker">DEIN LERNWEG</div>
-      <h2>In 30 Minuten zum Überblick</h2>
-      <div class="timeline">
-        <div><b>05 min</b><span><strong>Grundlagen</strong><small>Begriffe und Zusammenhänge verstehen</small></span></div>
-        <div><b>17 min</b><span><strong>Raumbeispiele</strong><small>Sieben Länder und ihre Schwerpunkte</small></span></div>
-        <div><b>04 min</b><span><strong>Vergleichen</strong><small>Gemeinsamkeiten und Unterschiede erkennen</small></span></div>
-        <div><b>04 min</b><span><strong>Wissen prüfen</strong><small>Kurzer Selbsttest mit Rückmeldung</small></span></div>
-      </div>
-    </section>
-
-    <section class="section-block">
-      <div class="section-kicker">DIE SIEBEN RAUMBEISPIELE</div>
-      <div class="section-title-row"><h2>Wähle ein Thema</h2><span class="muted">Tippen zum Öffnen</span></div>
-      <div id="caseGrid" class="case-grid"></div>
-    </section>
-
-    <section class="section-block">
-      <div class="section-kicker">ZENTRALE LEITFRAGE</div>
-      <div class="question-card">
-        <span class="quote-mark">“</span>
-        <h2>Wie unterscheiden sich landwirtschaftliche Produktionsweisen weltweit – und welche wirtschaftlichen, sozialen und ökologischen Folgen haben sie?</h2>
-        <p>Untersuche jedes Raumbeispiel aus mehreren Perspektiven. Eine gute Bewertung berücksichtigt nicht nur den Ertrag, sondern auch Menschen, Umwelt und Zukunftsfähigkeit.</p>
-      </div>
-    </section>
-
-    <section class="section-block" id="glossarySection">
-      <div class="section-kicker">NACHschlagen & VERSTEHEN</div>
-      <div class="section-title-row"><h2>Fachbegriffe</h2><span class="muted" id="termCount">0 Begriffe</span></div>
-      <p class="section-intro">Alle Begriffe sind hier gesammelt. Markierte Begriffe in den Themenkarten kannst du direkt antippen.</p>
-      <label class="search-wrap"><span>⌕</span><input id="termSearch" type="search" placeholder="Begriff suchen …" autocomplete="off"></label>
-      <div id="glossaryList" class="glossary-list"></div>
-    </section>
-
-    <section class="section-block">
-      <div class="section-kicker">VERGLEICHEN</div>
-      <h2>Was steht im Mittelpunkt?</h2>
-      <div class="compare-list" id="compareList"></div>
-    </section>
-
-    <section class="section-block" id="quizSection">
-      <div class="section-kicker">WISSENSCHECK · 4 MINUTEN</div>
-      <h2>Was hast du behalten?</h2>
-      <p class="section-intro">Beantworte fünf Fragen. Du bekommst direkt eine Rückmeldung.</p>
-      <div id="quiz" class="quiz-card"></div>
-    </section>
-
-    <section class="section-block">
-      <div class="section-kicker">DEIN ABSCHLUSS</div>
-      <h2>Das solltest du können</h2>
-      <div class="checklist">
-        <label><input type="checkbox"> Ich kann die sieben Raumbeispiele auf der Weltkarte verorten.</label>
-        <label><input type="checkbox"> Ich kann natürliche Voraussetzungen und Produktionsweisen beschreiben.</label>
-        <label><input type="checkbox"> Ich kann wirtschaftliche und soziale Folgen erklären.</label>
-        <label><input type="checkbox"> Ich kann ökologische Folgen und Nutzungskonflikte untersuchen.</label>
-        <label><input type="checkbox"> Ich kann die Nachhaltigkeit beurteilen und Vorschläge begründen.</label>
-      </div>
-    </section>
-  </main>
-
-  <footer><span>Geographie Q1 · Landwirtschaft weltweit</span><button id="resetProgress" class="text-button">Fortschritt zurücksetzen</button></footer>
-
-  <dialog id="caseDialog" class="modal">
-    <div class="modal-header"><span class="modal-kicker" id="caseNumber"></span><button class="close-button" data-close="caseDialog" aria-label="Schließen">×</button></div>
-    <div class="modal-body" id="caseContent"></div>
-    <div class="modal-footer"><button class="primary-button" id="markDone">Thema als bearbeitet markieren ✓</button></div>
-  </dialog>
-
-  <dialog id="termDialog" class="term-modal">
-    <button class="close-button close-floating" data-close="termDialog" aria-label="Schließen">×</button>
-    <div class="term-label">FACHBEGRIFF</div><h2 id="termTitle"></h2><p id="termDefinition"></p><div id="termExample" class="term-example"></div>
-  </dialog>
-
-  <script src="app.js"></script>
-</body>
-</html>
+<header class="top"><div class="brand">GEOGRAPHIE · Q1</div><div class="topline"><h1>Landwirtschaft weltweit</h1><span class="time">⏱ 20 Minuten</span></div><p>Produktionsweisen verstehen · Folgen beurteilen · Fachbegriffe sichern</p></header>
+<main>
+<section class="progress-card" aria-label="Lernfortschritt"><div class="progress-head"><strong>Dein Lernfortschritt</strong><strong id="progressText">0 %</strong></div><div class="bar"><span id="progressBar"></span></div><div class="stats"><span id="doneText">0 von 4 Lernschritten abgeschlossen</span><span id="scoreText">Noch keine Antworten bewertet</span></div></section>
+<nav class="steps" aria-label="Lernschritte"><a href="#start" data-step="0" class="active">1 · Einstieg</a><a href="#burkina" data-step="1">2 · Burkina Faso</a><a href="#weltweit" data-step="2">3 · Weltweit</a><a href="#check" data-step="3">4 · Check</a></nav>
+<section id="start" class="panel"><div class="eyebrow">SCHRITT 1 · CA. 1 MINUTE</div><h2>Worum geht es?</h2><p>Landwirtschaft ist weltweit sehr unterschiedlich organisiert. Manche Betriebe erzeugen vor allem Lebensmittel für die eigene Familie. Andere produzieren große Mengen für den Weltmarkt. Beides hat wirtschaftliche, soziale und ökologische Folgen.</p><div class="question"><strong>Leitfrage</strong><p>Wie unterscheiden sich landwirtschaftliche Produktionsweisen weltweit – und welche Folgen haben sie für Menschen, Wirtschaft und Umwelt?</p></div><p>In dieser Einheit lernst du das Raumbeispiel <strong>Burkina Faso</strong> genauer kennen. Anschließend überprüfst du dein Wissen zu den sechs weiteren Präsentationen.</p><button class="primary complete" data-complete="start">Einstieg abschließen</button></section>
+<section id="burkina" class="panel"><div class="eyebrow">SCHRITT 2 · CA. 8 MINUTEN</div><h2>Burkina Faso: Baumwolle und Subsistenzwirtschaft</h2><p class="lead">Ein kleiner landwirtschaftlicher Betrieb muss oft zwei Ziele miteinander verbinden: Geld verdienen und die eigene Familie ernähren.</p>
+<div class="fact-grid"><div class="fact"><span>Raum</span><strong>Westafrika</strong><small>Sahelzone und Sudan-Zone</small></div><div class="fact"><span>Klima</span><strong>Wechselfeucht</strong><small>Regen- und Trockenzeit</small></div><div class="fact"><span>Typische Feldfrüchte</span><strong>Hirse, Sorghum, Mais</strong><small>Grundnahrungsmittel</small></div><div class="fact"><span>Cash Crop</span><strong>Baumwolle</strong><small>für Verkauf und Export</small></div></div>
+<h3>1. Natürliche Voraussetzungen: Landwirtschaft unter unsicheren Bedingungen</h3><p>Burkina Faso ist ein Binnenstaat in Westafrika. Große Teile des Landes liegen im Übergangsraum zur <button class="term" data-term="Sahel">Sahelzone</button>. Das Klima ist heiß und die Niederschläge fallen überwiegend während einer begrenzten Regenzeit. Im Norden ist es trockener als im Süden. Die Regenzeit kann von Jahr zu Jahr unterschiedlich ausfallen: Sie kann spät beginnen, früh enden oder längere regenarme Phasen enthalten.</p><p>Für viele Bauernfamilien ist das ein großes Risiko, denn ein großer Teil der Landwirtschaft ist <button class="term" data-term="Regenfeldbau">Regenfeldbau</button>. Die Felder werden also nicht regelmäßig künstlich bewässert, sondern sind vom Regen abhängig. Bleibt der Regen aus, können Saatgut keimen und Pflanzen wachsen nur schlecht. Starker Regen kann dagegen Böden abschwemmen und Felder beschädigen. Häufig sind die Böden zudem nährstoffarm und können Wasser nur begrenzt speichern.</p>
+<h3>2. Zwei Ziele auf einem Hof: Essen und Einkommen</h3><p>Viele Familien betreiben <button class="term" data-term="Subsistenzwirtschaft">Subsistenzwirtschaft</button>. Sie bauen vor allem Nahrungsmittel für den eigenen Haushalt an. Dazu gehören beispielsweise Hirse, Sorghum und Mais. Diese Pflanzen bilden eine wichtige Grundlage der Ernährung. Was nach der Ernte übrig bleibt, kann verkauft oder getauscht werden.</p><p>Daneben bauen zahlreiche Kleinbauern Baumwolle an. Baumwolle ist eine <button class="term" data-term="Cash Crop">Cash Crop</button> – eine Marktfrucht, die nicht hauptsächlich gegessen, sondern verkauft wird. Aus den Baumwollfasern werden beispielsweise Textilien hergestellt. Der Verkauf bringt Geld, mit dem Familien Dinge kaufen können, die sie nicht selbst herstellen: etwa Schulmaterial, Kleidung, Medikamente oder Werkzeuge.</p><p>Damit entsteht ein <strong>Doppelziel</strong>: Nahrungsmittel sichern die Versorgung der Familie; Baumwolle soll Geld einbringen. Die Flächen, Arbeitskräfte und das verfügbare Geld müssen deshalb zwischen verschiedenen Nutzungen aufgeteilt werden.</p>
+<h3>3. Wie funktioniert der Baumwollanbau?</h3><p>Der Baumwollanbau findet überwiegend auf kleinen, familiengeführten Betrieben statt. Die Arbeit wird zu einem großen Teil von den Familienmitgliedern erledigt. Je nach Betrieb kommen einfache Geräte, Zugtiere oder Maschinen zum Einsatz. Saatgut, Dünger und Pflanzenschutzmittel kosten Geld. Häufig müssen diese Betriebsmittel vor der Ernte beschafft werden – also zu einem Zeitpunkt, an dem die Familie noch nicht weiß, wie gut die Ernte ausfallen wird.</p><p>Nach der Ernte wird die Baumwolle gesammelt und an Sammelstellen oder Unternehmen verkauft, die sie weiterverarbeiten und vermarkten. Damit sind die Bauern nicht nur von Wetter und Ernte abhängig, sondern auch von Einkaufspreisen, Qualität, Transport und dem internationalen Baumwollmarkt. Sinkt der Weltmarktpreis oder fällt die Ernte schlecht aus, kann das Einkommen deutlich zurückgehen.</p>
+<h3>4. Chancen und Probleme</h3><div class="two-col"><div><h4>Chancen</h4><ul><li>Baumwolle bringt Geldeinnahmen.</li><li>Der Verkauf verbindet ländliche Betriebe mit Märkten und Unternehmen.</li><li>Das Einkommen kann Ausgaben für Bildung, Gesundheit und landwirtschaftliche Betriebsmittel ermöglichen.</li></ul></div><div><h4>Risiken</h4><ul><li>Trockenheit und unregelmäßiger Regen gefährden die Ernte.</li><li>Schwankende Weltmarktpreise machen das Einkommen unsicher.</li><li>Ausgaben für Dünger und Pflanzenschutz können Familien finanziell belasten.</li><li>Einseitiger Anbau kann Böden beanspruchen und die Vielfalt auf den Feldern verringern.</li></ul></div></div>
+<h3>5. Warum ist Ernährungssicherung nicht automatisch gewährleistet?</h3><p>Auch wenn Baumwolle Geld einbringt, bedeutet das nicht automatisch, dass eine Familie jederzeit genug zu essen hat. Wenn eine Familie viel Fläche für Baumwolle nutzt, steht diese Fläche nicht gleichzeitig für Hirse oder Mais zur Verfügung. Fällt dann die Baumwollernte aus oder sinkt der Preis, fehlt möglicherweise Geld, um Lebensmittel zu kaufen. Umgekehrt kann der Baumwollverkauf helfen, Lebensmittel in Zeiten schlechter eigener Ernten zu bezahlen.</p><p><button class="term" data-term="Ernährungssicherung">Ernährungssicherung</button> bedeutet deshalb mehr als eine ausreichende Menge an Lebensmitteln im Land: Menschen müssen auch tatsächlich Zugang zu bezahlbarem, ausreichendem und geeignetem Essen haben. Einkommen, Preise, Ernten, Transport und politische Stabilität spielen dabei zusammen.</p>
+<h3>6. Was könnte die Landwirtschaft nachhaltiger machen?</h3><p>Eine Möglichkeit ist, verschiedene Nutzpflanzen miteinander zu kombinieren und Fruchtfolgen zu nutzen. Bei einer <button class="term" data-term="Fruchtfolge">Fruchtfolge</button> werden auf einem Feld nacheinander unterschiedliche Pflanzen angebaut. Das kann helfen, die Bodenfruchtbarkeit zu erhalten und den Schädlingsdruck zu verringern. Auch Kompost, Mist, Steinwälle entlang der Höhenlinien und kleine Wasserauffangstrukturen können helfen, Boden und Wasser zu schützen. Solche Maßnahmen ersetzen nicht alle Risiken, können die Widerstandsfähigkeit der Betriebe aber verbessern.</p><div class="takeaway"><strong>Merke:</strong> In Burkina Faso verbindet kleinbäuerliche Landwirtschaft die Produktion von Grundnahrungsmitteln für den eigenen Haushalt mit dem Anbau von Baumwolle als Marktfrucht. Diese Kombination schafft Einkommen, macht die Familien aber zugleich abhängig von Niederschlägen, Ernteerträgen und Weltmarktpreisen.</div>
+<div class="source-note">Faktenbasis und weiterführende Informationen: <a href="https://www.fao.org/family-farming/detail/en/c/1636566/" target="_blank" rel="noopener">FAO – Boden- und Wasserschutz in Burkina Faso</a> · <a href="https://www.fao.org/family-farming/detail/ar/c/1653655/" target="_blank" rel="noopener">FAO – Risiken der Baumwoll-Wertschöpfungskette</a> · <a href="https://www.fao.org/agriculture/ippm/projects/burkina-faso/en/" target="_blank" rel="noopener">FAO – Kleinbauern und Ernährungssicherheit</a> · <a href="https://www.fao.org/giews/countrybrief/country.jsp?code=BFA" target="_blank" rel="noopener">FAO – Länderbericht</a></div>
+<button class="primary complete" data-complete="burkina">Lerntext abgeschlossen</button></section>
+<section id="weltweit" class="panel"><div class="eyebrow">SCHRITT 3 · CA. 6 MINUTEN</div><h2>Die sechs weiteren Raumbeispiele</h2><p>Du hast die Präsentationen gehört. Ordne die zentralen Fachideen den Beispielen zu und prüfe, ob du die Zusammenhänge verstanden hast. Tippe auf einen Fachbegriff, wenn du eine Erklärung brauchst.</p>
+<div class="case-list">
+<article class="case"><div><span class="case-no">02</span><h3>Kolumbien · Bananenplantagen</h3><p>Große Plantagen erzeugen Bananen für den Weltmarkt. Wichtig sind die Stationen vom Anbau über Verpackung und Transport bis zum Verkauf im Supermarkt.</p><p class="keywords">Plantagenwirtschaft · Weltmarkt · Wertschöpfungskette · Arbeitsbedingungen</p></div><div class="mini-q"><strong>Denke nach:</strong> An welcher Stelle der <button class="term" data-term="Wertschöpfungskette">Wertschöpfungskette</button> entstehen Kosten – und an welchen Stellen können Gewinne anfallen?</div></article>
+<article class="case"><div><span class="case-no">03</span><h3>Brasilien · Sojaanbau in Amazonien</h3><p>Großbetrieblicher, exportorientierter Sojaanbau ist Teil einer Agrarindustrie. Die Ausweitung von Anbauflächen und Verkehrswegen kann Landnutzungsänderungen und Entwaldung verstärken.</p><p class="keywords">Agribusiness · Exportorientierung · Intensivierung · Entwaldung</p></div><div class="mini-q"><strong>Denke nach:</strong> Warum kann steigende Nachfrage nach Soja den Druck auf Waldflächen erhöhen?</div></article>
+<article class="case"><div><span class="case-no">04</span><h3>Indonesien · Palmöl</h3><p>Ölpalmen werden häufig in großflächigen Monokulturen angebaut. Palmöl ist wirtschaftlich bedeutend und steckt in vielen Produkten. Die Ausweitung von Plantagen kann Regenwald und Lebensräume gefährden.</p><p class="keywords">Monokultur · Biodiversität · Regenwaldzerstörung · Nutzungskonflikt</p></div><div class="mini-q"><strong>Denke nach:</strong> Weshalb ist eine artenreiche Regenwaldfläche ökologisch etwas anderes als eine Palmöl-Monokultur?</div></article>
+<article class="case"><div><span class="case-no">05</span><h3>Indien (Punjab) · Reis und Weizen</h3><p>Die Grüne Revolution steigerte Erträge unter anderem durch Hochertragssorten, Bewässerung und Kunstdünger. Intensive Bewässerung kann jedoch den Grundwasserspiegel sinken lassen.</p><p class="keywords">Grüne Revolution · Hochertragssorten · Kunstdünger · Grundwasserabsenkung</p></div><div class="mini-q"><strong>Denke nach:</strong> Warum kann eine Maßnahme, die kurzfristig höhere Erträge ermöglicht, langfristig ein Problem verursachen?</div></article>
+<article class="case"><div><span class="case-no">06</span><h3>Ägypten (Niltal) · Bewässerung</h3><p>Im trockenen Klima ermöglicht Bewässerung Landwirtschaft. Wenn Wasser verdunstet, können gelöste Salze im Boden zurückbleiben und sich anreichern. Das beeinträchtigt das Pflanzenwachstum.</p><p class="keywords">Bewässerungslandwirtschaft · Tragfähigkeit · Bodenversalzung · Bodendegradation</p></div><div class="mini-q"><strong>Denke nach:</strong> Wie kann Bewässerung gleichzeitig Voraussetzung für Landwirtschaft und Ursache einer Bodenschädigung sein?</div></article>
+<article class="case"><div><span class="case-no">07</span><h3>Mosambik · Land Grabbing</h3><p>Bei großflächigen Agrarinvestitionen erhalten externe Unternehmen oder Investoren Zugang zu Land. Konflikte entstehen, wenn lokale Nutzungsrechte, Weideflächen oder die Versorgung der Bevölkerung nicht ausreichend berücksichtigt werden.</p><p class="keywords">Land Grabbing · Landrechte · Investitionen · Ernährungssicherung</p></div><div class="mini-q"><strong>Denke nach:</strong> Warum ist die formale Vergabe eines Grundstücks nicht automatisch gerecht gegenüber den Menschen, die es bisher genutzt haben?</div></article>
+</div><button class="primary complete" data-complete="weltweit">Präsentationswissen wiederholt</button></section>
+<section id="check" class="panel"><div class="eyebrow">SCHRITT 4 · CA. 5 MINUTEN</div><h2>Wissenscheck</h2><p>Beantworte die Fragen. Nach jeder Antwort erhältst du eine kurze Rückmeldung. Deine Trefferquote wird automatisch berechnet.</p><div id="quiz"></div><div class="quiz-footer"><span id="quizProgress">0 von 10 Fragen beantwortet</span><span id="quizScore">Richtig: –</span></div><button id="finishQuiz" class="primary" disabled>Wissenscheck abschließen</button><div id="result" class="result" hidden></div></section>
+<section class="panel glossary-panel"><div class="eyebrow">ZUM NACHSCHLAGEN</div><h2>Fachbegriffe-Lexikon</h2><p>Suche einen Begriff oder tippe im Text auf einen markierten Begriff.</p><input id="glossarySearch" type="search" placeholder="Fachbegriff suchen …" aria-label="Fachbegriff suchen"><div id="glossary" class="glossary"></div></section>
+<footer><p>Geographie Q1 · Lernmodul Landwirtschaft weltweit</p><button id="reset" class="text-button">Fortschritt zurücksetzen</button></footer>
+</main>
+<div id="termModal" class="modal" hidden><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="termTitle"><button class="close" id="closeModal" aria-label="Schließen">×</button><div class="eyebrow">FACHBEGRIFF</div><h2 id="termTitle"></h2><p id="termDefinition"></p></div></div>
+<script src="app.js"></script>
+</body></html>
