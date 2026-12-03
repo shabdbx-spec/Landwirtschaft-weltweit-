@@ -22,3 +22,7 @@ Die Burkina-Faso-Darstellung orientiert sich an Informationen der FAO und ergän
 - FAO: [Bottlenecks, risks and stresses in the cotton supply chain in Burkina Faso](https://www.fao.org/family-farming/detail/ar/c/1653655/)
 - FAO: [Burkina Faso – IPPM programme](https://www.fao.org/agriculture/ippm/projects/burkina-faso/en/)
 - FAO: [GIEWS Country Brief – Burkina Faso](https://www.fao.org/giews/countrybrief/country.jsp?code=BFA)
+
+
+## Version 6 – interaktive Weltkarte
+Die sechs weiteren Raumbeispiele sind jetzt als anklickbare Marker auf einer gemeinsamen OpenStreetMap-Weltkarte dargestellt. Beim Anklicken erscheinen Kurzbeschreibung, Fachbegriffe und Denkfrage. Leaflet und die Kartendaten werden über das Internet geladen; für die Karte ist eine Internetverbindung erforderlich.

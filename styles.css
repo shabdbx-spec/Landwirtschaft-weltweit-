@@ -5,3 +5,54 @@
 .map-sketch{max-width:360px;margin:8px auto 16px;background:#f4f7f3;border:1px solid var(--line);border-radius:12px;padding:8px}.map-sketch svg{display:block;width:100%;height:auto}.map-sketch path{fill:#d7e1d7;stroke:#718779;stroke-width:2;stroke-linejoin:round}.map-sketch path.map-west{fill:#9dbda4;stroke:#39765a}.map-sketch circle{fill:#b54c36;stroke:white;stroke-width:3}.map-sketch text{font:10px system-ui;fill:#66736c}
 
 .region-map{margin:18px 0 24px;padding:14px;background:#f4f7f3;border:1px solid var(--line);border-radius:14px}.region-map>strong{display:block;color:var(--green);margin:0 0 8px}.region-map svg{display:block;width:100%;height:auto}.map-caption{font-size:.78rem;color:var(--muted);margin:8px 0 0!important}
+
+/* Karten und Raumbeispiel-Kacheln: OpenStreetMap */
+.region-map{padding:16px;margin:20px 0 24px;background:#f8faf8;border:1px solid #dce5dc;border-radius:16px;overflow:hidden}
+.map-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.map-heading strong{color:var(--green);font-size:1rem}
+.map-heading span{font-size:.72rem;font-weight:750;color:#526b5b;background:#e8f0e9;padding:5px 9px;border-radius:20px;white-space:nowrap}
+.osm-map{display:block;width:100%;height:300px;border:0;border-radius:11px;background:#e9eee9}
+.osm-main{height:340px}
+.map-caption{font-size:.78rem;color:var(--muted);margin:10px 2px 0!important}
+.case-list{gap:16px}
+.case{grid-template-columns:minmax(0,1.15fr) minmax(250px,.85fr);gap:14px;padding:17px;border-radius:16px;background:linear-gradient(145deg,#fff 0%,#fbfcfb 100%);box-shadow:0 3px 14px #233a2b08}
+.case-copy{min-width:0}
+.case h3{font-size:1.08rem;line-height:1.3;margin:8px 0}
+.case-no{background:#e8f0e9;color:#28563c;letter-spacing:.04em}
+.case .keywords{margin-top:12px;padding-top:10px;border-top:1px solid #e8eee8;line-height:1.5}
+.case-map{min-width:0;align-self:stretch;display:flex;flex-direction:column;gap:5px}
+.case-map iframe{display:block;width:100%;height:178px;border:0;border-radius:11px;background:#e9eee9}
+.case-map span{font-size:.65rem;color:#7a867e;text-align:right}
+.case .mini-q{grid-column:1/-1;background:#f1f5f1;border-left:3px solid var(--green2);border-radius:8px;padding:11px 14px;line-height:1.5}
+@media(max-width:650px){.case{grid-template-columns:1fr}.case-map iframe{height:190px}.case .mini-q{grid-column:auto}.osm-main{height:280px}.map-heading{align-items:flex-start;flex-direction:column;gap:6px}}
+
+/* Karten und Raumbeispiel-Kacheln: OpenStreetMap */
+.region-map{padding:16px;margin:20px 0 24px;background:#f8faf8;border:1px solid #dce5dc;border-radius:16px;overflow:hidden}
+.map-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.map-heading strong{color:var(--green);font-size:1rem}
+.map-heading span{font-size:.72rem;font-weight:750;color:#526b5b;background:#e8f0e9;padding:5px 9px;border-radius:20px;white-space:nowrap}
+.osm-map{display:block;width:100%;height:300px;border:0;border-radius:11px;background:#e9eee9}
+.osm-main{height:340px}
+.map-caption{font-size:.78rem;color:var(--muted);margin:10px 2px 0!important}
+.case-list{gap:16px}
+.case{grid-template-columns:minmax(0,1.15fr) minmax(250px,.85fr);gap:14px;padding:17px;border-radius:16px;background:linear-gradient(145deg,#fff 0%,#fbfcfb 100%);box-shadow:0 3px 14px #233a2b08}
+.case-copy{min-width:0}
+.case h3{font-size:1.08rem;line-height:1.3;margin:8px 0}
+.case-no{background:#e8f0e9;color:#28563c;letter-spacing:.04em}
+.case .keywords{margin-top:12px;padding-top:10px;border-top:1px solid #e8eee8;line-height:1.5}
+.case-map{min-width:0;align-self:stretch;display:flex;flex-direction:column;gap:5px}
+.case-map iframe{display:block;width:100%;height:178px;border:0;border-radius:11px;background:#e9eee9}
+.case-map span{font-size:.65rem;color:#7a867e;text-align:right}
+.case .mini-q{grid-column:1/-1;background:#f1f5f1;border-left:3px solid var(--green2);border-radius:8px;padding:11px 14px;line-height:1.5}
+@media(max-width:650px){.case{grid-template-columns:1fr}.case-map iframe{height:190px}.case .mini-q{grid-column:auto}.osm-main{height:280px}.map-heading{align-items:flex-start;flex-direction:column;gap:6px}}
+.map-sketch{max-width:100%;margin:12px 0 16px;padding:8px;background:#f8faf8;border:1px solid var(--line);border-radius:12px}
+.map-sketch iframe{display:block;width:100%;height:220px;border:0;border-radius:8px}
+.map-sketch p{font-size:.68rem;color:var(--muted);text-align:right;margin:5px 2px 0}
+
+/* Anklickbare Weltkarte für die sechs weiteren Raumbeispiele */
+.world-map-wrap{margin:20px 0 8px;padding:14px;background:#f6f8f5;border:1px solid var(--line);border-radius:16px}
+.world-map-instructions{font-size:.92rem;color:#42534a;margin:0 0 12px}.map-pin-key{color:#39765a;font-size:1.15rem;margin-right:5px}
+#worldMap{width:100%;height:490px;border-radius:12px;overflow:hidden;background:#e8eee8;z-index:0}
+.map-popup{font:14px/1.45 system-ui,sans-serif;color:#24312b}.map-popup-number{font-size:10px;font-weight:800;letter-spacing:.08em;color:#39765a}.map-popup h3{font-size:16px;line-height:1.25;margin:4px 0 7px}.map-popup p{margin:6px 0}.map-popup-terms{font-size:11px;font-weight:700;color:#39765a;border-top:1px solid #e3eae3;padding-top:6px}.map-popup-question{background:#f1f5f1;padding:8px;border-radius:7px;margin-top:8px!important}
+.leaflet-popup-content{margin:12px 14px}.leaflet-container{font-family:inherit}
+@media(max-width:650px){#worldMap{height:390px}.world-map-wrap{padding:9px}}
