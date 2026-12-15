@@ -56,3 +56,8 @@
 .map-popup{font:14px/1.45 system-ui,sans-serif;color:#24312b}.map-popup-number{font-size:10px;font-weight:800;letter-spacing:.08em;color:#39765a}.map-popup h3{font-size:16px;line-height:1.25;margin:4px 0 7px}.map-popup p{margin:6px 0}.map-popup-terms{font-size:11px;font-weight:700;color:#39765a;border-top:1px solid #e3eae3;padding-top:6px}.map-popup-question{background:#f1f5f1;padding:8px;border-radius:7px;margin-top:8px!important}
 .leaflet-popup-content{margin:12px 14px}.leaflet-container{font-family:inherit}
 @media(max-width:650px){#worldMap{height:390px}.world-map-wrap{padding:9px}}
+
+/* Interaktive Lückentexte */
+.fill-text{line-height:2.6; font-size:1.02rem;}
+.inline-blank{display:inline-block;max-width:210px;min-width:145px;margin:3px 4px;padding:8px 28px 8px 10px;border:1px solid var(--line,#cbd5e1);border-radius:9px;background:var(--card,#fff);font:inherit;color:inherit;vertical-align:middle;}
+.inline-blank:focus{outline:2px solid var(--accent,#2563eb);outline-offset:2px;}

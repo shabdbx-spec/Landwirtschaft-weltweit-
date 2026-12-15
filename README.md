@@ -1,6 +1,6 @@
 # Landwirtschaft weltweit – Geographie Q1
 
-Interaktive, responsive 20-Minuten-Lerneinheit für GitHub Pages.
+Interaktive, responsive Lerneinheit ohne feste Zeitvorgabe für GitHub Pages.
 
 ## Inhalt
 - Lernschwerpunkt: ausführlicher Informationstext zu Burkina Faso (kleinbäuerlicher Baumwollanbau und Subsistenzwirtschaft)
