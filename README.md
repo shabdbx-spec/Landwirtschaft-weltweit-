@@ -6,7 +6,7 @@ Interaktive, responsive Lerneinheit ohne feste Zeitvorgabe für GitHub Pages.
 - Lernschwerpunkt: ausführlicher Informationstext zu Burkina Faso (kleinbäuerlicher Baumwollanbau und Subsistenzwirtschaft)
 - Sechs kurze Wiederholungsimpulse zu den weiteren Präsentationen
 - 25 anklickbare Fachbegriffe mit Erklärungen und durchsuchbares Lexikon
-- 11 automatisch ausgewertete Wissensfragen mit unmittelbarem Feedback
+- 46 automatisch ausgewertete Wissensfragen (10 zu Burkina Faso, je 6 zu den sechs weiteren Raumbeispielen) mit unmittelbarem Feedback
 - Sichtbarer Lernfortschritt (abgeschlossene Schritte) und Trefferquote in Prozent
 - Funktioniert ohne Backend; der Lernstand gilt während der geöffneten Sitzung
 
