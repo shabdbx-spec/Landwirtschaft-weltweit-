@@ -61,3 +61,22 @@
 .fill-text{line-height:2.6; font-size:1.02rem;}
 .inline-blank{display:inline-block;max-width:210px;min-width:145px;margin:3px 4px;padding:8px 28px 8px 10px;border:1px solid var(--line,#cbd5e1);border-radius:9px;background:var(--card,#fff);font:inherit;color:inherit;vertical-align:middle;}
 .inline-blank:focus{outline:2px solid var(--accent,#2563eb);outline-offset:2px;}
+
+
+/* Aufgabenkarten: lebendigere Hierarchie und visuelle Orientierung */
+.task-card{position:relative;overflow:hidden;padding:20px 21px 19px;margin:18px 0 20px;border:1px solid #dce5dc;border-radius:18px;background:linear-gradient(145deg,#fff 0%,#fbfcfa 100%);box-shadow:0 5px 18px rgba(34,65,46,.055);transition:transform .18s ease,box-shadow .18s ease}
+.task-card:before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:#7da58a}
+.task-card.task-type-multi:before{background:#d1a34f}.task-card.task-type-match:before,.task-card.task-type-connect:before{background:#729bb5}.task-card.task-type-sequence:before{background:#9b87b6}.task-card.task-type-fill:before{background:#c78c72}.task-card.task-type-map:before{background:#5b9c9b}
+.task-card:hover{box-shadow:0 9px 24px rgba(34,65,46,.09);transform:translateY(-1px)}
+.task-topline{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:9px}
+.task-card .q-meta{font-size:.66rem;letter-spacing:.09em;color:#728078}
+.task-kind{display:inline-flex;align-items:center;gap:6px;border-radius:30px;padding:4px 10px;background:#edf3ee;color:#365f47;font-size:.72rem;font-weight:800;letter-spacing:.01em}
+.task-kind b{font-size:.95rem;line-height:1}.task-type-multi .task-kind{background:#fbf3e4;color:#896522}.task-type-match .task-kind,.task-type-connect .task-kind{background:#edf3f8;color:#496b83}.task-type-sequence .task-kind{background:#f2eef8;color:#725b91}.task-type-fill .task-kind{background:#f8efeb;color:#925e49}.task-type-map .task-kind{background:#eaf4f3;color:#397674}
+.task-card h3{font-size:1.13rem;line-height:1.35;margin:5px 0 8px;letter-spacing:-.012em}.task-card>p:not(.instruction){font-size:.96rem;color:#45544b;margin:0 0 15px}
+.task-card .options{gap:9px}.task-card .option{position:relative;min-height:48px;padding:11px 14px;background:#f7f9f7;border:1px solid #e0e7e0;border-radius:12px;line-height:1.45;transition:background .15s,border-color .15s,transform .15s}.task-card .option span{display:grid;place-items:center;flex:0 0 25px;height:25px;border-radius:8px;background:#e8efe9;color:#3e6c4e;font-size:.78rem}.task-card .option:hover:not(:disabled){background:#eef5ef;border-color:#91b39a;transform:translateX(2px)}.task-card .option.correct{background:#e8f5eb;border-color:#70a982}.task-card .option.correct span{background:#cce6d2;color:#245a35}.task-card .option.wrong{background:#fff0ed;border-color:#d58b7d}
+.task-card .multi-option{background:#f8faf8;border-color:#e0e7e0;border-radius:12px;padding:12px 14px;line-height:1.45;transition:background .15s,border-color .15s}.task-card .multi-option:has(input:checked){background:#edf5ee;border-color:#8eaf96}.task-card .multi-option input{accent-color:#39765a}
+.task-card .match-row{background:#f7f9f7;border:1px solid #e0e7e0;border-radius:12px;padding:12px 14px}.task-card .match-row strong{line-height:1.45}.task-card .match-row select,.task-card .inline-blank{border:1px solid #cbd9ce;border-radius:10px;background-color:#fff;min-height:42px;padding:8px 11px}.task-card .fill-text{background:#f8f5ef;border:1px dashed #d9c6a5;border-radius:13px;padding:15px 16px;line-height:2.9}.task-card .inline-blank{background:#fffdf9;border-color:#d8c29a;min-width:150px}
+.task-card .small-check{display:inline-flex;align-items:center;gap:8px;background:#28563c;color:#fff;border:0;border-radius:10px;padding:10px 16px;font-size:.88rem;box-shadow:0 2px 5px #244b3b20;transition:background .15s,transform .15s}.task-card .small-check:before{content:"✓";font-weight:900}.task-card .small-check:hover:not(:disabled){background:#193e2b;transform:translateY(-1px)}
+.task-card .feedback{border-radius:12px;padding:13px 15px;line-height:1.5}.task-card .feedback.good{border:1px solid #c8e3cf}.task-card .feedback.bad{border:1px solid #f0d1c9}
+@media(max-width:600px){.task-card{padding:17px 15px 16px}.task-topline{align-items:flex-start}.task-kind{font-size:.68rem}.task-card .fill-text{padding:11px}.task-card .inline-blank{min-width:125px}}
+@media(prefers-reduced-motion:reduce){.task-card,.task-card .option,.task-card .small-check{transition:none}}
